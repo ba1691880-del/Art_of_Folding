@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ArtOfFolding</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background: #f5f5f5; color: #333;  }
+
+        /* NAVBAR */
+        .navbar {
+            background: #ff6f61;
+            padding: 15px 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffdec9 !important;
+        }
+
+        .dropdown-menu a:hover {
+            background-color: #ffd8b1;
+        }
+
+        /* About Us Section */
+        h1 {
+            font-size: 2.5rem;
+            color: #ff6f61;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto ;
+        }
+
+        .about-section {
+            background-color: #fff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-section h2 {
+            font-size: 28px;
+            color: #2e3a59;
+            margin-bottom: 20px;
+        }
+
+        .about-section p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .about-section img {
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            height: auto;
+        }
+
+        .team-member {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 30px;
+        }
+
+        .team-card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+            text-align: center;
+            width: 250px;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .team-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .team-card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-bottom: 15px;
+        }
+
+        .team-card h5 {
+            font-size: 20px;
+            color: #2e3a59;
+            margin-bottom: 10px;
+        }
+
+        .team-card p {
+            font-size: 16px;
+            color: #777;
+        }
+
+        .team-card .social-links a {
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 20px;
+            color: #ff6f61;
+        }
+
+        /* FOOTER */
+        footer .social i {
+            font-size: 25px;
+            margin: 0 12px;
+            transition: .3s;
+            cursor: pointer;
+        }
+
+        footer .social i:hover {
+            transform: scale(1.3);
+            color: #000;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #ff6f61;
+            padding: 20px;
+            text-align: center;
+            margin-top: 40px;
+            color: white;
+        }
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .team-card {
+                width: 45%;
+                margin: 10px 0;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .team-card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body style="background-color: rgb(173, 226, 226);">
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="index.html">ArtOfFolding</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span>☰</span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+            <li class="nav-item"><a class="nav-link" href="origamiinfo.html">Origami Info</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- About Us Section -->
+<div class="container">
+    <h1>About Us</h1>
+
+    <!-- About Section -->
+    <div class="about-section">
+        <h2>Who We Are</h2>
+        <p>
+            At <strong>ArtOfFolding</strong>, we are passionate about sharing the ancient art of Origami with the world. Our mission is to teach and inspire individuals of all ages through the transformative power of paper folding. With an ever-growing collection of tutorials and designs, we aim to bring the beauty and intricacy of Origami into the lives of every creative soul.
+        </p>
+
+        <p>
+            From simple designs to complex, intricate models, we offer something for everyone. Whether you're just getting started or you're an advanced Origami artist, our resources are tailored to help you improve your skills and ignite your creativity.
+        </p>
+
+      
+    </div>
+
+    <!-- Team Section -->
+    <div class="about-section">
+        <h2>Our Team</h2>
+        <p>
+            Our team consists of passionate Origami artists, designers, and educators dedicated to sharing the beauty of paper folding. Meet the people behind ArtOfFolding:
+        </p>
+
+        <div class="team-member">
+            <!-- Team Member 1 -->
+            <div class="team-card">
+                <img src="https://img.pikbest.com/png-images/20250519/animated-man-in-suit-smiling-professional-business-cartoon-male-character_11723385.png!w700wp" alt="Team Member 1">
+                <h5>TOHEED ALI</h5>
+                <p>Origami Master & Lead Instructor</p>
+                <div class="social-links">
+                    <a href="https://twitter.com/johndoe" target="_blank">🐦</a>
+                    <a href="https://www.linkedin.com/in/johndoe" target="_blank">🔗</a>
+                </div>
+            </div>
+
+            <!-- Team Member 2 -->
+            <div class="team-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu-SHPafYSI5vmkM45boJdVLAo43IgfTXYJF-wAfqPUDD9cEh5Ym0mbJmosKM92mdmBxI&usqp=CAU" alt="Team Member 2">
+                <h5>ROMAN KHALID</h5>
+                <p>Origami Artist & Designer</p>
+                <div class="social-links">
+                    <a href="https://twitter.com/janesmith" target="_blank">🐦</a>
+                    <a href="https://www.linkedin.com/in/janesmith" target="_blank">🔗</a>
+                </div>
+            </div>
+
+            <!-- Team Member 3 -->
+            <div class="team-card">
+                <img src="data:image/jpeg;base64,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" alt="Team Member 3">
+                <h5>MOHAMMAD BILAL</h5>
+                <p>Graphic Designer & Content Creator</p>
+                <div class="social-links">
+                    <a href="https://twitter.com/marklee" target="_blank">🐦</a>
+                    <a href="https://www.linkedin.com/in/marklee" target="_blank">🔗</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="team-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_H2wPPTrx6hgL6HEiZ8jJDEC5e3SkODP46A&s" alt="Team Member 1">
+                <h5>MUSTUFA MIRZA</h5>`
+                <p>Origami Master & Lead Instructor</p>
+                <div class="social-links">
+                    <a href="https://twitter.com/johndoe" target="_blank">🐦</a>
+                    <a href="https://www.linkedin.com/in/johndoe" target="_blank">🔗</a>
+                </div>
+            </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 ArtOfFolding | All Rights Reserved</p>
+
+    <div class="social mt-2">
+
+        <a href="#"><i class="fab fa-facebook text-white"></i></a>
+        <a href="#"><i class="fab fa-instagram text-white"></i></a>
+        <a href="#"><i class="fab fa-twitter text-white"></i></a>
+        <a href="#"><i class="fab fa-tiktok text-white"></i></a>
+        <a href="#"><i class="fab fa-google-play text-white"></i></a>
+
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS & Popper -->
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ArtOfFolding</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: rgb(173, 226, 226);
+            color: #333;
+        }
+
+        .navbar {
+            background: #ff6f61;
+            padding: 15px 25px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .navbar-nav .nav-link {
+            color: white !important;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffdec9 !important;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #ff6f61;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto
+            ;
+        }
+
+        .contact-section {
+            background-color: #fff;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-section h2 {
+            font-size: 28px;
+            color: #2e3a59;
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            font-size: 16px;
+        }
+
+        .form-control:focus {
+            border-color: #ff6f61;
+            box-shadow: 0 0 8px rgba(255, 111, 97, 0.6);
+        }
+
+        .important-text {
+            font-weight: 600;
+            color: #ff6f61;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #ff6f61;
+            padding: 25px;
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+        }
+
+        footer .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-bottom: 10px;
+        }
+
+        footer .icon i {
+            font-size: 26px;
+            padding: 10px;
+            border-radius: 50%;
+            color: white;
+            background: rgba(255,255,255,0.2);
+            transition: 0.3s ease;
+        }
+
+        footer .icon:hover i {
+            transform: scale(1.25);
+        }
+
+        /* Social Hover Colors */
+        footer .fb:hover i { background: #1877F2; }
+        footer .tw:hover i { background: #1DA1F2; }
+        footer .ig:hover i { background: #E1306C; }
+        footer .tt:hover i { background: black; }
+        footer .ps:hover i { background: #34A853; }
+
+        #popupModal .modal-content {
+            border-radius: 12px;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg">
+    <a class="navbar-brand" href="index.html">ArtOfFolding</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span>☰</span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+            <li class="nav-item"><a class="nav-link" href="origamiinfo.html">Origami Info</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Contact Us Section -->
+<div class="container">
+    <h1>Contact Us</h1>
+
+    <div class="contact-section">
+
+        <h2>We'd Love to Hear From You!</h2>
+        <p class="text-center">Feel free to reach out to us anytime!</p>
+
+        <form id="contactForm">
+            
+            <div class="form-group mb-3">
+                <label>Your Name <span class="important-text">*</span></label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group mb-3">
+                <label>Email Address <span class="important-text">*</span></label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group mb-3">
+                <label>Password <span class="important-text">*</span></label>
+                <input type="password" class="form-control" id="password" placeholder="Create a password" required>
+            </div>
+
+            <div class="form-group mb-3">
+                <label>Message <span class="important-text">*</span></label>
+                <textarea class="form-control" id="message" rows="5" placeholder="Your message here..." required></textarea>
+            </div>
+
+            <!-- FIXED GOOGLE MAP -->
+            <div class="form-group mb-3">
+                <label class="important-text">Our Location</label>
+                <div style="width: 100%; height: 350px; border-radius: 10px; overflow: hidden;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28945.25854678075!2d67.02801045!3d24.93519095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33e7c7fd1adbd%3A0x4c9c3d34e83228c!2sAptech%20Learning%20North%20Nazimabad%20Center!5e0!3m2!1sen!2sPK!4v1706962000000!5m2!1sen!2sPK"
+                        width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-danger w-100">Send Message</button>
+        </form>
+    </div>
+</div>
+
+<!-- Popup Modal -->
+<div class="modal fade" id="popupModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 id="popupTitle" class="modal-title"></h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="popupMessage"></div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="social-icons">
+        <a href="https://facebook.com" target="_blank" class="icon fb"><i class="bi bi-facebook"></i></a>
+        <a href="https://twitter.com" target="_blank" class="icon tw"><i class="bi bi-twitter"></i></a>
+        <a href="https://instagram.com" target="_blank" class="icon ig"><i class="bi bi-instagram"></i></a>
+        <a href="https://tiktok.com" target="_blank" class="icon tt"><i class="bi bi-tiktok"></i></a>
+        <a href="https://play.google.com/store" target="_blank" class="icon ps"><i class="bi bi-google-play"></i></a>
+    </div>
+
+    © 2025 ArtOfFolding | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Validation + Popup Script -->
+<script>
+    document.getElementById("contactForm").addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const password = document.getElementById("password").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        let errors = [];
+
+        if (name.length < 3) errors.push("Name must be at least 3 characters.");
+        if (!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) errors.push("Please enter a valid email.");
+        if (password.length < 6) errors.push("Password must be at least 6 characters.");
+        if (message.length < 10) errors.push("Message must be at least 10 characters long.");
+
+        const modal = new bootstrap.Modal(document.getElementById("popupModal"));
+
+        if (errors.length > 0) {
+            document.getElementById("popupTitle").innerHTML = "Form Error!";
+            document.getElementById("popupMessage").innerHTML = errors.join("<br>");
+            modal.show();
+        } else {
+            document.getElementById("popupTitle").innerHTML = "Success!";
+            document.getElementById("popupMessage").innerHTML = "Thank you for contacting us. We will reply soon!";
+            modal.show();
+
+            document.getElementById("contactForm").reset();
+        }
+    });
+</script>
+
+</body>
+</html>
